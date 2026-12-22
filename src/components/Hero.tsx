@@ -74,9 +74,6 @@ export default function Hero() {
               <span className="rounded-pill bg-brand px-2.5 py-1 text-[11px] font-semibold text-ink">
                 배변 1회
               </span>
-              <span className="rounded-pill bg-white/15 px-2.5 py-1 text-[11px] font-semibold">
-                배뇨 2회
-              </span>
             </div>
           </div>
         </div>

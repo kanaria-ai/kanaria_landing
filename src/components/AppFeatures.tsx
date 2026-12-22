@@ -4,9 +4,13 @@ import Reveal from "./Reveal";
 const features = [
   {
     tag: "건강 스코어",
-    title: "숫자 하나로 읽는\n오늘의 장 상태",
+    title: "숫자 하나로 읽는\n최근 장 상태",
     desc: "AI가 분류한 대변 유형(브리스톨 1~7형)과 배변 빈도로 0~100점을 계산해요. 정상 범위인 3형과 4형의 비율이 높을수록 점수가 올라가요.",
-    bullets: ["기간별 평균 점수와 정상 비율", "배변 유형 추이 산점도", "유형 분포 도넛 차트"],
+    bullets: [
+      "기간별 평균 점수와 정상 비율",
+      "배변 유형 추이 산점도",
+      "유형 분포 도넛 차트",
+    ],
     img: "/app/score.png",
     alt: "카나리아 앱 건강 스코어 화면. 86점 게이지와 배변 유형 추이 차트",
   },
@@ -14,7 +18,11 @@ const features = [
     tag: "다이어리",
     title: "기분과 물 섭취\n운동까지 한 페이지에",
     desc: "캘린더에서 날짜를 고르면 그날의 화장실 기록과 함께 기분, 물 섭취, 운동 강도를 기록할 수 있어요.",
-    bullets: ["기록일이 표시되는 주간/월간 캘린더", "기분 · 물 잔 수 · 운동 강도", "그날의 배변·배뇨 요약"],
+    bullets: [
+      "기록일이 표시되는 주간/월간 캘린더",
+      "기분 · 물 잔 수 · 운동 강도",
+      "그날의 배변 요약",
+    ],
     img: "/app/diary.png",
     alt: "카나리아 앱 다이어리 화면. 캘린더와 기분, 물 섭취 기록",
   },
@@ -22,7 +30,11 @@ const features = [
     tag: "직접 기록",
     title: "비데가 없는 곳에서도\n30초면 기록",
     desc: "외출 중이거나 다른 화장실을 썼다면 앱에서 직접 남기세요. 사진을 찍으면 AI가 자동으로 분석해요. 사진 없이 유형과 색상, 증상을 직접 골라 기록할 수도 있어요.",
-    bullets: ["배변/배뇨 선택과 소요 시간", "브리스톨 7유형 타일", "사진 기록은 항상 블러 처리"],
+    bullets: [
+      "소요 시간 기록",
+      "브리스톨 7유형 타일",
+      "사진 기록은 항상 블러 처리",
+    ],
     img: "/app/checkin.png",
     alt: "카나리아 앱 화장실 기록 화면. 브리스톨 유형 선택 목록",
   },
@@ -30,7 +42,11 @@ const features = [
     tag: "기기 & 가족",
     title: "비데 한 대로\n가족 각자의 기록",
     desc: "가족을 같은 기기에 등록하면 기록은 각자의 계정에 따로 저장돼요. 기기 탭에서 연결 상태와 지금 누가 쓰고 있는지 볼 수 있어요.",
-    bullets: ["연결 상태와 사용 중인 사람 표시", "소유자/구성원 역할", "기기 별칭"],
+    bullets: [
+      "연결 상태와 사용 중인 사람 표시",
+      "소유자/구성원 역할",
+      "기기 별칭",
+    ],
     img: "/app/device-connected.png",
     alt: "카나리아 앱 기기 화면. 연결 상태와 내 기기 목록",
   },
@@ -65,10 +81,15 @@ export default function AppFeatures() {
                   <h3 className="mt-3 whitespace-pre-line text-2xl font-extrabold leading-snug tracking-[-0.02em] md:text-3xl">
                     {f.title}
                   </h3>
-                  <p className="mt-5 text-[17px] leading-relaxed text-muted">{f.desc}</p>
+                  <p className="mt-5 text-[17px] leading-relaxed text-muted">
+                    {f.desc}
+                  </p>
                   <ul className="mt-6 space-y-2.5">
                     {f.bullets.map((b) => (
-                      <li key={b} className="flex items-center gap-2.5 text-[15px] text-ink-2">
+                      <li
+                        key={b}
+                        className="flex items-center gap-2.5 text-[15px] text-ink-2"
+                      >
                         <span className="h-1.5 w-1.5 rounded-full bg-brand-deep" />
                         {b}
                       </li>
@@ -82,7 +103,11 @@ export default function AppFeatures() {
                     aria-hidden
                     className="absolute -inset-10 -z-10 rounded-[3rem] bg-gradient-to-b from-brand-tint to-transparent"
                   />
-                  <PhoneMockup src={f.img} alt={f.alt} sizes="(min-width: 640px) 280px, 240px" />
+                  <PhoneMockup
+                    src={f.img}
+                    alt={f.alt}
+                    sizes="(min-width: 640px) 280px, 240px"
+                  />
                 </div>
               </Reveal>
             </div>
