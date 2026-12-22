@@ -4,8 +4,8 @@ import Logo from "./Logo";
 const links = [
   { href: "/#how", label: "스마트 비데" },
   { href: "/#app", label: "카나리아 앱" },
+  { href: "/#team", label: "만든 사람들" },
   { href: "/#faq", label: "FAQ" },
-  { href: "/team", label: "만든 사람들" },
 ];
 
 export default function Nav() {

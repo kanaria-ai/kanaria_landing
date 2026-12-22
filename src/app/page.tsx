@@ -4,6 +4,7 @@ import Problem from "@/components/Problem";
 import AppFeatures from "@/components/AppFeatures";
 import HowItWorks from "@/components/HowItWorks";
 import Trust from "@/components/Trust";
+import Team from "@/components/Team";
 import Faq from "@/components/Faq";
 import Cta from "@/components/Cta";
 import Contact from "@/components/Contact";
@@ -19,6 +20,7 @@ export default function Home() {
         <HowItWorks />
         <AppFeatures />
         <Trust />
+        <Team />
         <Faq />
         <Cta />
         <Contact />
